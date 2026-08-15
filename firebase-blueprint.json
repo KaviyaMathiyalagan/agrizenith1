@@ -1,0 +1,98 @@
+{
+  "entities": {
+    "User": {
+      "title": "User Profile",
+      "description": "User profile data stored in Firestore",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Firebase Auth UID"
+        },
+        "email": {
+          "type": "string",
+          "description": "User email address"
+        },
+        "name": {
+          "type": "string",
+          "description": "User full name",
+          "maxLength": 100
+        },
+        "createdAt": {
+          "type": "string",
+          "description": "Creation ISO timestamp"
+        },
+        "updatedAt": {
+          "type": "string",
+          "description": "Last updated ISO timestamp"
+        }
+      },
+      "required": ["uid", "email", "name"]
+    },
+    "Prediction": {
+      "title": "Plant Disease Prediction Record",
+      "description": "AI CNN analysis result for a plant leaf image",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Prediction record ID"
+        },
+        "userId": {
+          "type": "string",
+          "description": "User ID who submitted the image"
+        },
+        "plant_name": {
+          "type": "string",
+          "description": "Identified plant species name",
+          "maxLength": 100
+        },
+        "disease_name": {
+          "type": "string",
+          "description": "Identified disease name or Healthy",
+          "maxLength": 150
+        },
+        "confidence": {
+          "type": "number",
+          "description": "CNN model prediction confidence percentage"
+        },
+        "severity": {
+          "type": "string",
+          "description": "Disease severity: Low, Medium, High, or None"
+        },
+        "input_method": {
+          "type": "string",
+          "description": "Method used to acquire leaf image: UPLOAD or CAMERA"
+        },
+        "notes": {
+          "type": "string",
+          "description": "User optional notes",
+          "maxLength": 1000
+        },
+        "imageUrl": {
+          "type": "string",
+          "description": "URL or base64 data for the leaf image"
+        },
+        "createdAt": {
+          "type": "string",
+          "description": "ISO timestamp when prediction was recorded"
+        }
+      },
+      "required": ["id", "userId", "plant_name", "disease_name", "confidence"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": {
+        "$ref": "#/entities/User"
+      },
+      "description": "User account document"
+    },
+    "/predictions/{predictionId}": {
+      "schema": {
+        "$ref": "#/entities/Prediction"
+      },
+      "description": "Plant disease prediction records"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Global Catch-All Deny
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // --- Global Helper Primitives ---
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() > 0 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    // --- Entity Validation Helpers ---
+    function isValidUser(data) {
+      return data.keys().hasAll(['uid', 'email', 'name'])
+        && data.keys().size() <= 5
+        && data.uid is string && data.uid.size() > 0 && data.uid.size() <= 128
+        && data.email is string && data.email.size() > 0 && data.email.size() <= 200
+        && data.name is string && data.name.size() > 0 && data.name.size() <= 100;
+    }
+
+    function isValidPrediction(data) {
+      return data.keys().hasAll(['id', 'userId', 'plant_name', 'disease_name', 'confidence'])
+        && data.keys().size() <= 15
+        && data.id is string && data.id.size() > 0 && data.id.size() <= 128
+        && data.userId is string && data.userId == request.auth.uid
+        && data.plant_name is string && data.plant_name.size() > 0 && data.plant_name.size() <= 100
+        && data.disease_name is string && data.disease_name.size() > 0 && data.disease_name.size() <= 150
+        && data.confidence is number && data.confidence >= 0 && data.confidence <= 100
+        && (!('severity' in data) || (data.severity is string && data.severity.size() <= 50))
+        && (!('input_method' in data) || (data.input_method is string && data.input_method in ['UPLOAD', 'CAMERA']))
+        && (!('notes' in data) || (data.notes is string && data.notes.size() <= 1000));
+    }
+
+    // --- Users Collection Rules ---
+    match /users/{userId} {
+      allow get: if isOwner(userId) && isValidId(userId);
+      allow list: if isSignedIn() && resource.data.uid == request.auth.uid;
+      allow create: if isOwner(userId) && isValidId(userId) && isValidUser(incoming());
+      allow update: if isOwner(userId) && isValidId(userId) && isValidUser(incoming()) && incoming().uid == existing().uid;
+      allow delete: if false; // User accounts cannot be deleted directly via client SDK
+    }
+
+    // --- Predictions Collection Rules ---
+    match /predictions/{predictionId} {
+      allow get: if isSignedIn() && isValidId(predictionId) && resource.data.userId == request.auth.uid;
+      allow list: if isSignedIn() && resource.data.userId == request.auth.uid;
+      allow create: if isSignedIn() && isValidId(predictionId) && isValidPrediction(incoming());
+      allow update: if isSignedIn() && isValidId(predictionId) && resource.data.userId == request.auth.uid && incoming().userId == existing().userId && isValidPrediction(incoming());
+      allow delete: if isSignedIn() && isValidId(predictionId) && resource.data.userId == request.auth.uid;
+    }
+
+  }
+}

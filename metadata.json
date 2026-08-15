@@ -1,0 +1,6 @@
+{
+  "name": "AgriZenith",
+  "description": "Smart Plant Disease Detection Powered by AI using CNN Model with Camera & Upload Support",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

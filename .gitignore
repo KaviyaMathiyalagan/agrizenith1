@@ -1,0 +1,20 @@
+# Virtual environments
+.venv/
+.venv-1/
+
+# Large ML Model files
+*.h5
+*.pkl
+*.pth
+*.onnx
+
+# Uploaded images
+uploads/
+ml_api/.venv-tf/
+.venv-tf/
+.venv-1/
+node_modules/
+.env
+__pycache__/
+ml_api/__pycache__/
+*.pyc

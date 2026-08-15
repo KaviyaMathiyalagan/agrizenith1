@@ -1,0 +1,12 @@
+@"
+ml_api/model/*.h5
+ml_api/.venv-tf/
+.venv-tf/
+.venv-1/
+node_modules/
+uploads/
+.env
+__pycache__/
+ml_api/__pycache__/
+*.pyc
+"@ | Out-File -FilePath .gitignore -Encoding utf8

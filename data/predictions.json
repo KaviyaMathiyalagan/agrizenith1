@@ -1,0 +1,932 @@
+[
+  {
+    "userId": "usr_1786406934697_u0q7m",
+    "imageUrl": "/uploads/leaf_1786767797137_31n4e.jpg",
+    "plantName": "Corn (Maize)",
+    "diseaseName": "Healthy Corn Plant",
+    "confidence": 0.5,
+    "isHealthy": true,
+    "severity": "Healthy",
+    "description": "Sturdy green blades without rust pustules or leaf blights, showing high vigor for ear development.",
+    "symptoms": [
+      "Deep green wide leaves",
+      "Unblemished stalk",
+      "Strong root anchorage"
+    ],
+    "treatment": [
+      "No treatment required. Ensure adequate nitrogen fertilizer during knee-high and tassel stages."
+    ],
+    "prevention": [
+      "Maintain proper weed control and crop rotation."
+    ],
+    "inputMethod": "UPLOAD",
+    "id": "pred_1786767798344_euu5n",
+    "createdAt": "2026-08-15T04:23:18.344Z"
+  },
+  {
+    "userId": "usr_1786406934697_u0q7m",
+    "imageUrl": "/uploads/leaf_1786755618580_pbzvt.jpg",
+    "plantName": "Squash",
+    "diseaseName": "Squash Powdery Mildew",
+    "confidence": 0.696,
+    "isHealthy": false,
+    "severity": "Moderate",
+    "description": "A very common fungal disease of cucurbits caused by Podosphaera xanthii, coating leaves in white powder and reducing photosynthesis.",
+    "symptoms": [
+      "White powdery fungal spots on upper and lower leaf surfaces",
+      "Leaves yellow, curl, and die as infection progresses",
+      "Reduced fruit size and sugar content"
+    ],
+    "treatment": [
+      "Apply sulfur, potassium bicarbonate, or neem oil at first sign of white spots.",
+      "Remove and destroy heavily infected leaves."
+    ],
+    "prevention": [
+      "Space plants for good air circulation.",
+      "Choose mildew-resistant squash varieties.",
+      "Water at the base rather than overhead."
+    ],
+    "inputMethod": "UPLOAD",
+    "id": "pred_1786755619231_8wbof",
+    "createdAt": "2026-08-15T01:00:19.231Z"
+  },
+  {
+    "userId": "usr_1786406934697_u0q7m",
+    "imageUrl": "/uploads/leaf_1786755366553_l4guy.jpg",
+    "plantName": "Pepper (Bell)",
+    "diseaseName": "Pepper Bacterial Spot",
+    "confidence": 1,
+    "isHealthy": false,
+    "severity": "High",
+    "description": "Caused by Xanthomonas campestris pv. vesicatoria, bacterial spot causes severe defoliation and fruit spotting in peppers.",
+    "symptoms": [
+      "Small yellow-green or dark water-soaked spots on leaves",
+      "Leaves turn yellow and drop prematurely",
+      "Raised rough dark spots on green peppers"
+    ],
+    "treatment": [
+      "Apply copper sprays combined with mancozeb weekly during warm wet periods.",
+      "Remove infected foliage promptly."
+    ],
+    "prevention": [
+      "Use certified disease-free seeds.",
+      "Avoid overhead watering and field work when wet."
+    ],
+    "inputMethod": "UPLOAD",
+    "id": "pred_1786755367402_i6wra",
+    "createdAt": "2026-08-15T00:56:07.402Z"
+  },
+  {
+    "userId": "usr_1786406934697_u0q7m",
+    "imageUrl": "/uploads/leaf_1786755132678_d79fp.jpg",
+    "plantName": "Pepper (Bell)",
+    "diseaseName": "Pepper Bacterial Spot",
+    "confidence": 1,
+    "isHealthy": false,
+    "severity": "High",
+    "description": "Caused by Xanthomonas campestris pv. vesicatoria, bacterial spot causes severe defoliation and fruit spotting in peppers.",
+    "symptoms": [
+      "Small yellow-green or dark water-soaked spots on leaves",
+      "Leaves turn yellow and drop prematurely",
+      "Raised rough dark spots on green peppers"
+    ],
+    "treatment": [
+      "Apply copper sprays combined with mancozeb weekly during warm wet periods.",
+      "Remove infected foliage promptly."
+    ],
+    "prevention": [
+      "Use certified disease-free seeds.",
+      "Avoid overhead watering and field work when wet."
+    ],
+    "inputMethod": "UPLOAD",
+    "id": "pred_1786755133755_34ksr",
+    "createdAt": "2026-08-15T00:52:13.755Z"
+  },
+  {
+    "userId": "usr_1786406934697_u0q7m",
+    "imageUrl": "/uploads/leaf_1786755092783_07w68.jpg",
+    "plantName": "Tomato",
+    "diseaseName": "Tomato Late Blight",
+    "confidence": 0.469,
+    "isHealthy": false,
+    "severity": "Severe",
+    "description": "Late blight is a destructive water-mold infection caused by Phytophthora infestans. It can destroy entire tomato crops in cool, wet conditions within days.",
+    "symptoms": [
+      "Large, dark water-soaked greasy patches on leaves",
+      "White cottony fungal growth on undersides of leaves in humid conditions",
+      "Brown firm rot on green and ripe tomato fruits"
+    ],
+    "treatment": [
+      "Destroy and discard heavily infected plants immediately (do not compost).",
+      "Apply preventive systemic fungicides like copper or metalaxyl upon first detection."
+    ],
+    "prevention": [
+      "Plant late blight-resistant cultivars (e.g., Defiant PHR, Iron Lady).",
+      "Monitor local agricultural blight warnings during cool rainy spells."
+    ],
+    "inputMethod": "UPLOAD",
+    "id": "pred_1786755093635_aif9v",
+    "createdAt": "2026-08-15T00:51:33.635Z"
+  },
+  {
+    "userId": "usr_1786406934697_u0q7m",
+    "imageUrl": "/uploads/leaf_1786754084265_9he5e.jpg",
+    "plantName": "Corn (Maize)",
+    "diseaseName": "Northern Corn Leaf Blight",
+    "confidence": 0.748,
+    "isHealthy": false,
+    "severity": "High",
+    "description": "Caused by the fungus Exserohilum turcicum, this disease produces large cigar-shaped gray-green lesions and can cause substantial yield loss under cool, humid conditions.",
+    "symptoms": [
+      "Long, elliptical cigar-shaped gray-green to tan lesions on leaves",
+      "Lesions often begin on lower leaves and spread upward",
+      "Leaves may die entirely in severe infections"
+    ],
+    "treatment": [
+      "Apply foliar fungicide (strobilurin or triazole class) at first sign of lesions, especially before tasseling.",
+      "Remove and destroy heavily infected crop residue after harvest."
+    ],
+    "prevention": [
+      "Plant resistant or tolerant hybrids.",
+      "Rotate corn with non-host crops such as soybean.",
+      "Till under infected residue to reduce overwintering spores."
+    ],
+    "inputMethod": "UPLOAD",
+    "id": "pred_1786754084884_rzwoy",
+    "createdAt": "2026-08-15T00:34:44.884Z"
+  },
+  {
+    "userId": "usr_1786406934697_u0q7m",
+    "imageUrl": "/uploads/leaf_1786753932678_92ek5.jpg",
+    "plantName": "Corn (Maize)",
+    "diseaseName": "Healthy Corn Plant",
+    "confidence": 0.5,
+    "isHealthy": true,
+    "severity": "Healthy",
+    "description": "Sturdy green blades without rust pustules or leaf blights, showing high vigor for ear development.",
+    "symptoms": [
+      "Deep green wide leaves",
+      "Unblemished stalk",
+      "Strong root anchorage"
+    ],
+    "treatment": [
+      "No treatment required. Ensure adequate nitrogen fertilizer during knee-high and tassel stages."
+    ],
+    "prevention": [
+      "Maintain proper weed control and crop rotation."
+    ],
+    "inputMethod": "UPLOAD",
+    "id": "pred_1786753933375_ua9ph",
+    "createdAt": "2026-08-15T00:32:13.375Z"
+  },
+  {
+    "userId": "usr_1786406934697_u0q7m",
+    "imageUrl": "/uploads/leaf_1786753629190_0s31i.jpg",
+    "plantName": "Corn (Maize)",
+    "diseaseName": "Corn Common Rust",
+    "confidence": 0.529,
+    "isHealthy": false,
+    "severity": "Moderate",
+    "description": "Caused by Puccinia sorghi, common rust causes reddish-brown powdery pustules on both upper and lower corn leaf surfaces.",
+    "symptoms": [
+      "Small brownish-red powdery pustules scattered across leaves",
+      "Pustules turn black as plant matures (teliospores)",
+      "Leaf chlorosis and death in severe infestations"
+    ],
+    "treatment": [
+      "Apply foliar fungicides like triazoles or strobilurins if rust appears prior to silking stage on susceptible hybrids."
+    ],
+    "prevention": [
+      "Plant rust-resistant corn hybrids.",
+      "Plant early in the season to avoid peak spore loads."
+    ],
+    "inputMethod": "UPLOAD",
+    "id": "pred_1786753629782_f93ft",
+    "createdAt": "2026-08-15T00:27:09.782Z"
+  },
+  {
+    "userId": "usr_1786406934697_u0q7m",
+    "imageUrl": "/uploads/leaf_1786744631321_uk83g.jpg",
+    "plantName": "Corn (Maize)",
+    "diseaseName": "Healthy Corn Plant",
+    "confidence": 0.503,
+    "isHealthy": true,
+    "severity": "Healthy",
+    "description": "Sturdy green blades without rust pustules or leaf blights, showing high vigor for ear development.",
+    "symptoms": [
+      "Deep green wide leaves",
+      "Unblemished stalk",
+      "Strong root anchorage"
+    ],
+    "treatment": [
+      "No treatment required. Ensure adequate nitrogen fertilizer during knee-high and tassel stages."
+    ],
+    "prevention": [
+      "Maintain proper weed control and crop rotation."
+    ],
+    "inputMethod": "UPLOAD",
+    "id": "pred_1786744631825_jqrn2",
+    "createdAt": "2026-08-14T21:57:11.825Z"
+  },
+  {
+    "userId": "usr_1786406934697_u0q7m",
+    "imageUrl": "/uploads/leaf_1786744597457_2l4a0.jpg",
+    "plantName": "Corn (Maize)",
+    "diseaseName": "Healthy Corn Plant",
+    "confidence": 1,
+    "isHealthy": true,
+    "severity": "Healthy",
+    "description": "Sturdy green blades without rust pustules or leaf blights, showing high vigor for ear development.",
+    "symptoms": [
+      "Deep green wide leaves",
+      "Unblemished stalk",
+      "Strong root anchorage"
+    ],
+    "treatment": [
+      "No treatment required. Ensure adequate nitrogen fertilizer during knee-high and tassel stages."
+    ],
+    "prevention": [
+      "Maintain proper weed control and crop rotation."
+    ],
+    "inputMethod": "UPLOAD",
+    "id": "pred_1786744597913_ulce3",
+    "createdAt": "2026-08-14T21:56:37.913Z"
+  },
+  {
+    "userId": "usr_1786406934697_u0q7m",
+    "imageUrl": "/uploads/leaf_1786744568498_gzig5.jpg",
+    "plantName": "Corn (Maize)",
+    "diseaseName": "Northern Corn Leaf Blight",
+    "confidence": 0.748,
+    "isHealthy": false,
+    "severity": "High",
+    "description": "Caused by the fungus Exserohilum turcicum, this disease produces large cigar-shaped gray-green lesions and can cause substantial yield loss under cool, humid conditions.",
+    "symptoms": [
+      "Long, elliptical cigar-shaped gray-green to tan lesions on leaves",
+      "Lesions often begin on lower leaves and spread upward",
+      "Leaves may die entirely in severe infections"
+    ],
+    "treatment": [
+      "Apply foliar fungicide (strobilurin or triazole class) at first sign of lesions, especially before tasseling.",
+      "Remove and destroy heavily infected crop residue after harvest."
+    ],
+    "prevention": [
+      "Plant resistant or tolerant hybrids.",
+      "Rotate corn with non-host crops such as soybean.",
+      "Till under infected residue to reduce overwintering spores."
+    ],
+    "inputMethod": "UPLOAD",
+    "id": "pred_1786744569034_wpyk8",
+    "createdAt": "2026-08-14T21:56:09.034Z"
+  },
+  {
+    "userId": "usr_1786406934697_u0q7m",
+    "imageUrl": "/uploads/leaf_1786744113952_hcj2m.jpg",
+    "plantName": "Corn (Maize)",
+    "diseaseName": "Healthy Corn Plant",
+    "confidence": 0.5,
+    "isHealthy": true,
+    "severity": "Healthy",
+    "description": "Sturdy green blades without rust pustules or leaf blights, showing high vigor for ear development.",
+    "symptoms": [
+      "Deep green wide leaves",
+      "Unblemished stalk",
+      "Strong root anchorage"
+    ],
+    "treatment": [
+      "No treatment required. Ensure adequate nitrogen fertilizer during knee-high and tassel stages."
+    ],
+    "prevention": [
+      "Maintain proper weed control and crop rotation."
+    ],
+    "inputMethod": "UPLOAD",
+    "id": "pred_1786744114585_ht0yk",
+    "createdAt": "2026-08-14T21:48:34.585Z"
+  },
+  {
+    "userId": "usr_1786406934697_u0q7m",
+    "imageUrl": "/uploads/leaf_1786743989667_885iu.jpg",
+    "plantName": "Corn (Maize)",
+    "diseaseName": "Northern Corn Leaf Blight",
+    "confidence": 0.705,
+    "isHealthy": false,
+    "severity": "High",
+    "description": "Caused by the fungus Exserohilum turcicum, this disease produces large cigar-shaped gray-green lesions and can cause substantial yield loss under cool, humid conditions.",
+    "symptoms": [
+      "Long, elliptical cigar-shaped gray-green to tan lesions on leaves",
+      "Lesions often begin on lower leaves and spread upward",
+      "Leaves may die entirely in severe infections"
+    ],
+    "treatment": [
+      "Apply foliar fungicide (strobilurin or triazole class) at first sign of lesions, especially before tasseling.",
+      "Remove and destroy heavily infected crop residue after harvest."
+    ],
+    "prevention": [
+      "Plant resistant or tolerant hybrids.",
+      "Rotate corn with non-host crops such as soybean.",
+      "Till under infected residue to reduce overwintering spores."
+    ],
+    "inputMethod": "UPLOAD",
+    "id": "pred_1786743990213_vc9iz",
+    "createdAt": "2026-08-14T21:46:30.213Z"
+  },
+  {
+    "userId": "usr_1786406934697_u0q7m",
+    "imageUrl": "/uploads/leaf_1786743866056_s21f8.jpg",
+    "plantName": "Corn (Maize)",
+    "diseaseName": "Healthy Corn Plant",
+    "confidence": 0.503,
+    "isHealthy": true,
+    "severity": "Healthy",
+    "description": "Sturdy green blades without rust pustules or leaf blights, showing high vigor for ear development.",
+    "symptoms": [
+      "Deep green wide leaves",
+      "Unblemished stalk",
+      "Strong root anchorage"
+    ],
+    "treatment": [
+      "No treatment required. Ensure adequate nitrogen fertilizer during knee-high and tassel stages."
+    ],
+    "prevention": [
+      "Maintain proper weed control and crop rotation."
+    ],
+    "inputMethod": "UPLOAD",
+    "id": "pred_1786743867409_6ad8x",
+    "createdAt": "2026-08-14T21:44:27.409Z"
+  },
+  {
+    "userId": "usr_1786406934697_u0q7m",
+    "imageUrl": "/uploads/leaf_1786735751767_jz7d0.jpg",
+    "plantName": "Corn (Maize)",
+    "diseaseName": "Corn Common Rust",
+    "confidence": 0.997,
+    "isHealthy": false,
+    "severity": "Moderate",
+    "description": "Caused by Puccinia sorghi, common rust causes reddish-brown powdery pustules on both upper and lower corn leaf surfaces.",
+    "symptoms": [
+      "Small brownish-red powdery pustules scattered across leaves",
+      "Pustules turn black as plant matures (teliospores)",
+      "Leaf chlorosis and death in severe infestations"
+    ],
+    "treatment": [
+      "Apply foliar fungicides like triazoles or strobilurins if rust appears prior to silking stage on susceptible hybrids."
+    ],
+    "prevention": [
+      "Plant rust-resistant corn hybrids.",
+      "Plant early in the season to avoid peak spore loads."
+    ],
+    "inputMethod": "UPLOAD",
+    "id": "pred_1786735752123_t1yha",
+    "createdAt": "2026-08-14T19:29:12.123Z"
+  },
+  {
+    "userId": "usr_1786406934697_u0q7m",
+    "imageUrl": "/uploads/leaf_1786735679949_p4tnb.jpg",
+    "plantName": "Corn (Maize)",
+    "diseaseName": "Healthy Corn Plant",
+    "confidence": 1,
+    "isHealthy": true,
+    "severity": "Healthy",
+    "description": "Sturdy green blades without rust pustules or leaf blights, showing high vigor for ear development.",
+    "symptoms": [
+      "Deep green wide leaves",
+      "Unblemished stalk",
+      "Strong root anchorage"
+    ],
+    "treatment": [
+      "No treatment required. Ensure adequate nitrogen fertilizer during knee-high and tassel stages."
+    ],
+    "prevention": [
+      "Maintain proper weed control and crop rotation."
+    ],
+    "inputMethod": "UPLOAD",
+    "id": "pred_1786735680205_ne65s",
+    "createdAt": "2026-08-14T19:28:00.205Z"
+  },
+  {
+    "userId": "usr_1786406934697_u0q7m",
+    "imageUrl": "/uploads/leaf_1786735590410_1g219.jpg",
+    "plantName": "Corn (Maize)",
+    "diseaseName": "Northern Corn Leaf Blight",
+    "confidence": 0.976,
+    "isHealthy": false,
+    "severity": "High",
+    "description": "Caused by the fungus Exserohilum turcicum, this disease produces large cigar-shaped gray-green lesions and can cause substantial yield loss under cool, humid conditions.",
+    "symptoms": [
+      "Long, elliptical cigar-shaped gray-green to tan lesions on leaves",
+      "Lesions often begin on lower leaves and spread upward",
+      "Leaves may die entirely in severe infections"
+    ],
+    "treatment": [
+      "Apply foliar fungicide (strobilurin or triazole class) at first sign of lesions, especially before tasseling.",
+      "Remove and destroy heavily infected crop residue after harvest."
+    ],
+    "prevention": [
+      "Plant resistant or tolerant hybrids.",
+      "Rotate corn with non-host crops such as soybean.",
+      "Till under infected residue to reduce overwintering spores."
+    ],
+    "inputMethod": "UPLOAD",
+    "id": "pred_1786735591474_s0xyh",
+    "createdAt": "2026-08-14T19:26:31.474Z"
+  },
+  {
+    "userId": "usr_1786406934697_u0q7m",
+    "imageUrl": "/uploads/leaf_1786726317711_xkdxv.jpg",
+    "plantName": "Peach",
+    "diseaseName": "Peach Bacterial Spot",
+    "confidence": 0.963,
+    "isHealthy": false,
+    "severity": "High",
+    "description": "Caused by Xanthomonas arboricola pv. pruni, this disease causes leaf spotting, defoliation, and unsightly fruit lesions, especially in wet seasons.",
+    "symptoms": [
+      "Small angular water-soaked spots on leaves that turn purple-brown",
+      "'Shot-hole' appearance as dead tissue falls out of leaves",
+      "Sunken, cracked spots on fruit skin"
+    ],
+    "treatment": [
+      "Apply copper-based bactericides during dormancy and early season.",
+      "Avoid excessive nitrogen fertilization which increases susceptibility."
+    ],
+    "prevention": [
+      "Plant resistant peach varieties where available.",
+      "Space trees for good airflow and avoid overhead irrigation."
+    ],
+    "inputMethod": "UPLOAD",
+    "id": "pred_1786726318463_2cltx",
+    "createdAt": "2026-08-14T16:51:58.463Z"
+  },
+  {
+    "userId": "usr_1786406934697_u0q7m",
+    "imageUrl": "/uploads/leaf_1786704507473_6sxx8.jpg",
+    "plantName": "Corn (Maize)",
+    "diseaseName": "Northern Corn Leaf Blight",
+    "confidence": 0.993,
+    "isHealthy": false,
+    "severity": "High",
+    "description": "Caused by the fungus Exserohilum turcicum, this disease produces large cigar-shaped gray-green lesions and can cause substantial yield loss under cool, humid conditions.",
+    "symptoms": [
+      "Long, elliptical cigar-shaped gray-green to tan lesions on leaves",
+      "Lesions often begin on lower leaves and spread upward",
+      "Leaves may die entirely in severe infections"
+    ],
+    "treatment": [
+      "Apply foliar fungicide (strobilurin or triazole class) at first sign of lesions, especially before tasseling.",
+      "Remove and destroy heavily infected crop residue after harvest."
+    ],
+    "prevention": [
+      "Plant resistant or tolerant hybrids.",
+      "Rotate corn with non-host crops such as soybean.",
+      "Till under infected residue to reduce overwintering spores."
+    ],
+    "inputMethod": "UPLOAD",
+    "id": "pred_1786704507739_jku1h",
+    "createdAt": "2026-08-14T10:48:27.739Z"
+  },
+  {
+    "userId": "usr_1786406934697_u0q7m",
+    "imageUrl": "/uploads/leaf_1786704014310_m1iis.jpg",
+    "plantName": "Unknown Leaf Sample",
+    "diseaseName": "Uncertain Foliar Anomaly",
+    "confidence": 0.993,
+    "isHealthy": false,
+    "severity": "Moderate",
+    "description": "The visual pattern on the leaf indicates potential localized stress, nutrient imbalance, or early stage fungal spot formation.",
+    "symptoms": [
+      "Irregular coloration or spotting on leaf blade",
+      "Potential leaf margin chlorosis or minor spotting"
+    ],
+    "treatment": [
+      "Isolate the plant from healthy crops as a precaution.",
+      "Inspect the underside of leaves with a hand lens for insects or spores.",
+      "Ensure good air circulation and avoid wetting leaves when watering.",
+      "Upload a closer, brightly lit photo of an individual leaf for re-analysis."
+    ],
+    "prevention": [
+      "Maintain clean soil hygiene.",
+      "Avoid nitrogen over-fertilization.",
+      "Use clean non-contaminated water sources."
+    ],
+    "inputMethod": "UPLOAD",
+    "id": "pred_1786704014644_v5y7b",
+    "createdAt": "2026-08-14T10:40:14.644Z"
+  },
+  {
+    "userId": "usr_1786406934697_u0q7m",
+    "imageUrl": "/uploads/leaf_1786702792307_9wcii.jpg",
+    "plantName": "Unknown Leaf Sample",
+    "diseaseName": "Uncertain Foliar Anomaly",
+    "confidence": 0.993,
+    "isHealthy": false,
+    "severity": "Moderate",
+    "description": "The visual pattern on the leaf indicates potential localized stress, nutrient imbalance, or early stage fungal spot formation.",
+    "symptoms": [
+      "Irregular coloration or spotting on leaf blade",
+      "Potential leaf margin chlorosis or minor spotting"
+    ],
+    "treatment": [
+      "Isolate the plant from healthy crops as a precaution.",
+      "Inspect the underside of leaves with a hand lens for insects or spores.",
+      "Ensure good air circulation and avoid wetting leaves when watering.",
+      "Upload a closer, brightly lit photo of an individual leaf for re-analysis."
+    ],
+    "prevention": [
+      "Maintain clean soil hygiene.",
+      "Avoid nitrogen over-fertilization.",
+      "Use clean non-contaminated water sources."
+    ],
+    "inputMethod": "UPLOAD",
+    "id": "pred_1786702792606_m6scz",
+    "createdAt": "2026-08-14T10:19:52.606Z"
+  },
+  {
+    "userId": "usr_demo_101",
+    "imageUrl": "/uploads/leaf_1786702678749_o2l3b.jpg",
+    "plantName": "Corn (Maize)",
+    "diseaseName": "Healthy Corn Plant",
+    "confidence": 1,
+    "isHealthy": true,
+    "severity": "Healthy",
+    "description": "Sturdy green blades without rust pustules or leaf blights, showing high vigor for ear development.",
+    "symptoms": [
+      "Deep green wide leaves",
+      "Unblemished stalk",
+      "Strong root anchorage"
+    ],
+    "treatment": [
+      "No treatment required. Ensure adequate nitrogen fertilizer during knee-high and tassel stages."
+    ],
+    "prevention": [
+      "Maintain proper weed control and crop rotation."
+    ],
+    "inputMethod": "UPLOAD",
+    "id": "pred_1786702678910_71x1b",
+    "createdAt": "2026-08-14T10:17:58.910Z"
+  },
+  {
+    "userId": "usr_1786406934697_u0q7m",
+    "imageUrl": "/uploads/leaf_1786702672284_z19fv.jpg",
+    "plantName": "Unknown Leaf Sample",
+    "diseaseName": "Uncertain Foliar Anomaly",
+    "confidence": 0.993,
+    "isHealthy": false,
+    "severity": "Moderate",
+    "description": "The visual pattern on the leaf indicates potential localized stress, nutrient imbalance, or early stage fungal spot formation.",
+    "symptoms": [
+      "Irregular coloration or spotting on leaf blade",
+      "Potential leaf margin chlorosis or minor spotting"
+    ],
+    "treatment": [
+      "Isolate the plant from healthy crops as a precaution.",
+      "Inspect the underside of leaves with a hand lens for insects or spores.",
+      "Ensure good air circulation and avoid wetting leaves when watering.",
+      "Upload a closer, brightly lit photo of an individual leaf for re-analysis."
+    ],
+    "prevention": [
+      "Maintain clean soil hygiene.",
+      "Avoid nitrogen over-fertilization.",
+      "Use clean non-contaminated water sources."
+    ],
+    "inputMethod": "UPLOAD",
+    "id": "pred_1786702672586_baecv",
+    "createdAt": "2026-08-14T10:17:52.586Z"
+  },
+  {
+    "userId": "usr_1786406934697_u0q7m",
+    "imageUrl": "/uploads/leaf_1786701892200_svm85.jpg",
+    "plantName": "Unknown Leaf Sample",
+    "diseaseName": "Uncertain Foliar Anomaly",
+    "confidence": 0.993,
+    "isHealthy": false,
+    "severity": "Moderate",
+    "description": "The visual pattern on the leaf indicates potential localized stress, nutrient imbalance, or early stage fungal spot formation.",
+    "symptoms": [
+      "Irregular coloration or spotting on leaf blade",
+      "Potential leaf margin chlorosis or minor spotting"
+    ],
+    "treatment": [
+      "Isolate the plant from healthy crops as a precaution.",
+      "Inspect the underside of leaves with a hand lens for insects or spores.",
+      "Ensure good air circulation and avoid wetting leaves when watering.",
+      "Upload a closer, brightly lit photo of an individual leaf for re-analysis."
+    ],
+    "prevention": [
+      "Maintain clean soil hygiene.",
+      "Avoid nitrogen over-fertilization.",
+      "Use clean non-contaminated water sources."
+    ],
+    "inputMethod": "UPLOAD",
+    "id": "pred_1786701892567_1f8gr",
+    "createdAt": "2026-08-14T10:04:52.567Z"
+  },
+  {
+    "userId": "usr_1786406934697_u0q7m",
+    "imageUrl": "/uploads/leaf_1786701714729_t2xg9.jpg",
+    "plantName": "Unknown Leaf Sample",
+    "diseaseName": "Uncertain Foliar Anomaly",
+    "confidence": 0.992,
+    "isHealthy": false,
+    "severity": "Moderate",
+    "description": "The visual pattern on the leaf indicates potential localized stress, nutrient imbalance, or early stage fungal spot formation.",
+    "symptoms": [
+      "Irregular coloration or spotting on leaf blade",
+      "Potential leaf margin chlorosis or minor spotting"
+    ],
+    "treatment": [
+      "Isolate the plant from healthy crops as a precaution.",
+      "Inspect the underside of leaves with a hand lens for insects or spores.",
+      "Ensure good air circulation and avoid wetting leaves when watering.",
+      "Upload a closer, brightly lit photo of an individual leaf for re-analysis."
+    ],
+    "prevention": [
+      "Maintain clean soil hygiene.",
+      "Avoid nitrogen over-fertilization.",
+      "Use clean non-contaminated water sources."
+    ],
+    "notes": "apple tree near a lake",
+    "inputMethod": "UPLOAD",
+    "id": "pred_1786701714899_jx4ax",
+    "createdAt": "2026-08-14T10:01:54.899Z"
+  },
+  {
+    "userId": "usr_1786406934697_u0q7m",
+    "imageUrl": "/uploads/leaf_1786414194158_8k8b1.jpg",
+    "plantName": "Tomato",
+    "diseaseName": "Tomato Bacterial Spot",
+    "confidence": 0.87,
+    "isHealthy": false,
+    "severity": "High",
+    "description": "Caused by Xanthomonas bacteria, bacterial spot leads to small dark lesions on leaves, stems, and fruit, reducing vigor and marketability.",
+    "symptoms": [
+      "Small (1-3mm) dark brown spots with water-soaked margins",
+      "Leaves turn yellow and drop off prematurely",
+      "Scabby, slightly raised dark spots on fruit skin"
+    ],
+    "treatment": [
+      "Spray copper hydroxide mixed with mancozeb to manage bacterial populations.",
+      "Remove infected leaves early when symptoms first appear.",
+      "Avoid handling tomato plants when leaves are wet."
+    ],
+    "prevention": [
+      "Use pathogen-free certified seed and disease-resistant transplants.",
+      "Avoid overhead sprinkler irrigation.",
+      "Rotate crops every 2-3 years."
+    ],
+    "inputMethod": "UPLOAD",
+    "id": "pred_1786414194190_y9rmi",
+    "createdAt": "2026-08-11T02:09:54.190Z"
+  },
+  {
+    "userId": "usr_1786406934697_u0q7m",
+    "imageUrl": "/uploads/leaf_1786414109631_0uwq7.jpg",
+    "plantName": "Apple",
+    "diseaseName": "Healthy Apple Tree",
+    "confidence": 0.86,
+    "isHealthy": true,
+    "severity": "Healthy",
+    "description": "The apple leaves are dark green, firm, and fully expanded, indicating optimal photosynthesis and canopy health.",
+    "symptoms": [
+      "Vibrant green glossy leaves",
+      "Smooth fruit skin",
+      "Clean leaf petioles"
+    ],
+    "treatment": [
+      "No disease intervention needed.",
+      "Perform annual dormant pruning to maintain light penetration."
+    ],
+    "prevention": [
+      "Inspect orchard regularly for pests and early leaf spots."
+    ],
+    "inputMethod": "UPLOAD",
+    "id": "pred_1786414109688_qg5zm",
+    "createdAt": "2026-08-11T02:08:29.688Z"
+  },
+  {
+    "userId": "usr_1786406934697_u0q7m",
+    "imageUrl": "/uploads/leaf_1786413854313_li6w4.jpg",
+    "plantName": "Grape",
+    "diseaseName": "Grape Black Rot",
+    "confidence": 0.62,
+    "isHealthy": false,
+    "severity": "High",
+    "description": "Caused by Phyllosticta ampelicida, black rot is one of the most serious diseases facing grape growers, turning berries into hard black shriveled mummies.",
+    "symptoms": [
+      "Small reddish-brown circular spots on leaves with dark borders",
+      "Infected berries turn brown, shrivel, and become black mummies covered in spore pimples"
+    ],
+    "treatment": [
+      "Apply captan, mancozeb, or myclobutanil fungicides early from bud break until 4 weeks post-bloom.",
+      "Remove all mummified berries during winter pruning."
+    ],
+    "prevention": [
+      "Ensure good canopy open design for breeze and sunshine.",
+      "Keep vineyard floor mowed clean."
+    ],
+    "inputMethod": "UPLOAD",
+    "id": "pred_1786413854332_pqpqj",
+    "createdAt": "2026-08-11T02:04:14.332Z"
+  },
+  {
+    "userId": "usr_1786406934697_u0q7m",
+    "imageUrl": "/uploads/leaf_1786413813528_cjwbu.jpg",
+    "plantName": "Tomato",
+    "diseaseName": "Tomato Late Blight",
+    "confidence": 0.62,
+    "isHealthy": false,
+    "severity": "Severe",
+    "description": "Late blight is a destructive water-mold infection caused by Phytophthora infestans. It can destroy entire tomato crops in cool, wet conditions within days.",
+    "symptoms": [
+      "Large, dark water-soaked greasy patches on leaves",
+      "White cottony fungal growth on the undersides of leaves in humid conditions",
+      "Brown firm rot on green and ripe tomato fruits",
+      "Rapid stem blackening and total foliage collapse"
+    ],
+    "treatment": [
+      "Destroy and discard heavily infected plants immediately (do not compost).",
+      "Apply preventive systemic fungicides like copper or metalaxyl upon first detection in the area.",
+      "Keep fruit dry and harvested early if late blight is present nearby.",
+      "Isolate affected garden beds."
+    ],
+    "prevention": [
+      "Plant late blight-resistant cultivars (e.g., Defiant PHR, Iron Lady).",
+      "Ensure maximum sunlight exposure and spacious row separation.",
+      "Monitor local agricultural Extension blight warnings during cool rainy spells.",
+      "Avoid planting near potato fields which host the same pathogen."
+    ],
+    "inputMethod": "UPLOAD",
+    "id": "pred_1786413813553_jk2b4",
+    "createdAt": "2026-08-11T02:03:33.553Z"
+  },
+  {
+    "userId": "usr_1786406934697_u0q7m",
+    "imageUrl": "/uploads/leaf_1786406978478_ad41y.jpg",
+    "plantName": "Tomato",
+    "diseaseName": "Tomato Late Blight",
+    "confidence": 0.62,
+    "isHealthy": false,
+    "severity": "Severe",
+    "description": "Late blight is a destructive water-mold infection caused by Phytophthora infestans. It can destroy entire tomato crops in cool, wet conditions within days.",
+    "symptoms": [
+      "Large, dark water-soaked greasy patches on leaves",
+      "White cottony fungal growth on the undersides of leaves in humid conditions",
+      "Brown firm rot on green and ripe tomato fruits",
+      "Rapid stem blackening and total foliage collapse"
+    ],
+    "treatment": [
+      "Destroy and discard heavily infected plants immediately (do not compost).",
+      "Apply preventive systemic fungicides like copper or metalaxyl upon first detection in the area.",
+      "Keep fruit dry and harvested early if late blight is present nearby.",
+      "Isolate affected garden beds."
+    ],
+    "prevention": [
+      "Plant late blight-resistant cultivars (e.g., Defiant PHR, Iron Lady).",
+      "Ensure maximum sunlight exposure and spacious row separation.",
+      "Monitor local agricultural Extension blight warnings during cool rainy spells.",
+      "Avoid planting near potato fields which host the same pathogen."
+    ],
+    "inputMethod": "UPLOAD",
+    "id": "pred_1786406978498_y17t0",
+    "createdAt": "2026-08-11T00:09:38.498Z"
+  },
+  {
+    "id": "pred_101",
+    "userId": "usr_demo_101",
+    "imageUrl": "https://images.unsplash.com/photo-1592417817098-8f3d6eb1b7a5?auto=format&fit=crop&q=80&w=600",
+    "plantName": "Tomato",
+    "diseaseName": "Tomato Early Blight",
+    "confidence": 0.947,
+    "isHealthy": false,
+    "severity": "Moderate",
+    "description": "Early blight is a common tomato disease caused by the fungus Alternaria solani. It produces target-like dark brown spots on lower leaves first, causing leaf collapse and reduced fruit yield.",
+    "symptoms": [
+      "Concentric ring 'target board' brown spots on older leaves",
+      "Yellow halo surrounding brown leaf lesions",
+      "Premature dropping of lower leaves",
+      "Sunken dark lesions on lower stems and fruit base"
+    ],
+    "treatment": [
+      "Prune and remove infected lower leaves immediately to prevent fungal spore spread.",
+      "Apply copper-based or chlorothalonil fungicide according to local agricultural label instructions.",
+      "Improve plant spacing to increase airflow and accelerate leaf drying after rain.",
+      "Mulch around the base of plants to prevent soil-borne spores from splashing onto foliage."
+    ],
+    "prevention": [
+      "Practice 3-4 year crop rotation with non-solanaceous crops.",
+      "Use drip irrigation instead of overhead watering to keep foliage dry.",
+      "Choose certified disease-resistant tomato varieties (e.g., Mountain Fresh).",
+      "Sanitize garden tools and stakes with 10% bleach solution between uses."
+    ],
+    "createdAt": "2026-08-09T23:39:19.545Z",
+    "notes": "Lower leaves showing target-like brown spots.",
+    "inputMethod": "CAMERA"
+  },
+  {
+    "id": "pred_102",
+    "userId": "usr_demo_101",
+    "imageUrl": "https://images.unsplash.com/photo-1588615419955-580a14f44778?auto=format&fit=crop&q=80&w=600",
+    "plantName": "Tomato",
+    "diseaseName": "Healthy Tomato Plant",
+    "confidence": 0.982,
+    "isHealthy": true,
+    "severity": "Healthy",
+    "description": "The foliage displays rich green coloration, vigorous growth, and no visible signs of pathogen infection or nutrient deficiency.",
+    "symptoms": [
+      "Uniform deep green leaves",
+      "Sturdy stem and vigorous shoot growth",
+      "Absence of spots, wilt, or discoloration"
+    ],
+    "treatment": [
+      "No disease treatment required.",
+      "Maintain balanced organic fertilization (N-P-K 5-10-10 or tomato food).",
+      "Ensure consistent soil moisture (1-1.5 inches of water per week)."
+    ],
+    "prevention": [
+      "Continue regular irrigation and pruning maintenance.",
+      "Inspect leaves weekly for early pest detection.",
+      "Maintain organic soil mulch layer."
+    ],
+    "createdAt": "2026-08-07T23:39:19.545Z",
+    "notes": "Greenhouse section B inspection sample.",
+    "inputMethod": "UPLOAD"
+  },
+  {
+    "id": "pred_103",
+    "userId": "usr_demo_101",
+    "imageUrl": "https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&q=80&w=600",
+    "plantName": "Potato",
+    "diseaseName": "Potato Late Blight",
+    "confidence": 0.914,
+    "isHealthy": false,
+    "severity": "Severe",
+    "description": "The historical cause of the Irish Potato Famine, late blight (Phytophthora infestans) quickly turns potato foliage into blackened decay and rots tubers.",
+    "symptoms": [
+      "Dark brown to black water-soaked lesions expanding rapidly",
+      "White powdery growth on underside of leaves in moist weather",
+      "Red-brown dry rot extending into tuber flesh"
+    ],
+    "treatment": [
+      "Apply preventive copper or translaminar fungicides.",
+      "Kill vines 2 weeks prior to harvest if late blight is active to prevent tuber contact."
+    ],
+    "prevention": [
+      "Plant certified disease-free seed tubers.",
+      "Hill up soil well around potatoes to shield tubers from spores.",
+      "Avoid overhead watering late in the day."
+    ],
+    "createdAt": "2026-08-05T23:39:19.545Z",
+    "notes": "Water-soaked lesion detected after rainy week.",
+    "inputMethod": "CAMERA"
+  },
+  {
+    "id": "pred_104",
+    "userId": "usr_demo_101",
+    "imageUrl": "https://images.unsplash.com/photo-1560493676-04071c5f467b?auto=format&fit=crop&q=80&w=600",
+    "plantName": "Apple",
+    "diseaseName": "Apple Scab",
+    "confidence": 0.889,
+    "isHealthy": false,
+    "severity": "Moderate",
+    "description": "Apple scab is caused by Venturia inaequalis fungus. It damages foliage and causes velvety olive spots that turn into dark corky lesions on fruit.",
+    "symptoms": [
+      "Olive-green velvety spots on leaves and fruit",
+      "Deformed, cracked, corky fruit surfaces",
+      "Yellowing and premature drop of apple leaves"
+    ],
+    "treatment": [
+      "Apply sulfur, lime-sulfur, or myclobutanil fungicide starting at green tip stage.",
+      "Rake and destroy fallen apple leaves in autumn to eliminate winter spore reservoir."
+    ],
+    "prevention": [
+      "Plant scab-resistant apple varieties (e.g., Liberty, Enterprise, Freedom).",
+      "Prune canopy for maximum sunlight and rapid drying."
+    ],
+    "createdAt": "2026-08-02T23:39:19.545Z",
+    "notes": "Orchard sample block 4.",
+    "inputMethod": "UPLOAD"
+  },
+  {
+    "id": "pred_105",
+    "userId": "usr_demo_101",
+    "imageUrl": "https://images.unsplash.com/photo-1530595467537-0b5996c41f2d?auto=format&fit=crop&q=80&w=600",
+    "plantName": "Corn (Maize)",
+    "diseaseName": "Healthy Corn Plant",
+    "confidence": 0.965,
+    "isHealthy": true,
+    "severity": "Healthy",
+    "description": "Sturdy green blades without rust pustules or leaf blights, showing high vigor for ear development.",
+    "symptoms": [
+      "Deep green wide leaves",
+      "Unblemished stalk",
+      "Strong root anchorage"
+    ],
+    "treatment": [
+      "No treatment required. Ensure adequate nitrogen fertilizer during knee-high and tassel stages."
+    ],
+    "prevention": [
+      "Maintain proper weed control and crop rotation."
+    ],
+    "createdAt": "2026-07-29T23:39:19.545Z",
+    "notes": "Field test batch 12.",
+    "inputMethod": "UPLOAD"
+  }
+]

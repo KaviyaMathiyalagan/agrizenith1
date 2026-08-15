@@ -1,0 +1,17 @@
+[
+  {
+    "id": "usr_demo_101",
+    "name": "Dr. Sarah Jenkins",
+    "email": "demo@agri.ai",
+    "passwordHash": "$2b$10$ywgFSEbAodj04DTj5jto..LjxSvlRIwlCm6lqT7ynZti.im4k.uFa",
+    "createdAt": "2026-07-11T23:39:19.538Z",
+    "avatarUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=250"
+  },
+  {
+    "id": "usr_1786406934697_u0q7m",
+    "name": "kaviya Mathiyalagan",
+    "email": "mathiyalagankaviya@gmail.com",
+    "passwordHash": "$2b$10$tuYal2reg1Eu9Q1pCkAcLepdwoT8LOS4RoMaNCNt.R5wmjD1cTNT6",
+    "createdAt": "2026-08-11T00:08:54.697Z"
+  }
+]
